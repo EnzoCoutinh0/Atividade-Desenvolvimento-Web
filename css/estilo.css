@@ -126,3 +126,132 @@ a:focus-visible {
   color: var(--branco);
 }
 
+/* ---------- Conteúdo e seções ---------- */
+.conteudo {
+  max-width: 1000px;
+  margin: var(--espaco-4) auto var(--espaco-5);
+  padding: 0 20px;
+}
+
+.secao {
+  background-color: var(--branco);
+  border: 1px solid var(--cinza-100);
+  border-radius: var(--raio);
+  padding: var(--espaco-4);
+  margin-bottom: 28px;
+  box-shadow: var(--sombra);
+}
+
+.secao:last-child {
+  margin-bottom: 0;
+}
+
+.secao__titulo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--azul-800);
+  font-size: 1.7rem;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.secao__titulo::before {
+  content: "";
+  flex-shrink: 0;
+  width: 8px;
+  height: 28px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--azul-600), var(--azul-800));
+}
+
+/* parágrafos seguidos dentro de uma seção ganham espaço entre si */
+.secao > p + p {
+  margin-top: 12px;
+}
+
+/* ---------- Formação ---------- */
+.formacao {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formacao__item {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--espaco-2);
+  padding: 14px 18px;
+  background-color: var(--cinza-50);
+  border-left: 4px solid var(--azul-600);
+  border-radius: var(--raio-pequeno);
+  transition: background-color var(--transicao), border-color var(--transicao);
+}
+
+.formacao__item:hover {
+  background-color: var(--azul-100);
+  border-left-color: var(--azul-800);
+}
+
+/* ---------- Conhecimentos (Flexbox) ---------- */
+.habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-2);
+}
+
+.habilidade {
+  flex: 1 1 180px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: var(--espaco-2);
+  background-color: var(--cinza-50);
+  border: 1px solid var(--cinza-100);
+  border-radius: 12px;
+  font-weight: 700;
+  transition: transform var(--transicao), border-color var(--transicao), box-shadow var(--transicao);
+}
+
+.habilidade:hover {
+  transform: translateY(-4px);
+  border-color: var(--azul-600);
+  box-shadow: var(--sombra-hover);
+}
+
+.habilidade__icone {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: var(--raio-pequeno);
+  background-color: var(--branco);
+  padding: 4px;
+}
+
+/* ---------- Projetos (Flexbox) ---------- */
+.projetos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-2);
+}
+
+.projeto {
+  flex: 1 1 280px;
+  padding: 20px;
+  background-color: var(--cinza-50);
+  border: 1px solid var(--cinza-100);
+  border-radius: 12px;
+  transition: transform var(--transicao), box-shadow var(--transicao);
+}
+
+.projeto:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-hover);
+}
+
+.projeto__titulo {
+  color: var(--azul-800);
+  font-size: 1.2rem;
+  margin-bottom: var(--espaco-1);
+}
+
