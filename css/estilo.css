@@ -308,3 +308,63 @@ a:focus-visible {
   font-size: 0.9rem;
 }
 
+/* ---------- Responsividade ---------- */
+@media (max-width: 720px) {
+  .cabecalho {
+    padding: 48px var(--espaco-2);
+  }
+
+  .cabecalho__titulo {
+    font-size: 2rem;
+  }
+
+  .menu__lista {
+    gap: 4px;
+    padding: var(--espaco-1);
+  }
+
+  .menu__link {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .conteudo {
+    margin-top: var(--espaco-3);
+    padding: 0 14px;
+  }
+
+  .secao {
+    padding: 20px;
+  }
+
+  .secao__titulo {
+    font-size: 1.4rem;
+  }
+
+  .formacao__item {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .contatos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .botao {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .habilidade,
+  .projeto {
+    transition: none;
+  }
+}
