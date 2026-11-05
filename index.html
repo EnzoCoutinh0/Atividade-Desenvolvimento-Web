@@ -3,76 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&amp;display=swap">
   <link rel="stylesheet" href="css/estilo.css">
   <title>Enzo Coutinho - Portfólio</title>
 </head>
 <body>
 
-  <header>
-    <h1>Olá, eu sou Enzo!</h1>
-    <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
+  <header class="cabecalho">
+    <h1 class="cabecalho__titulo">Olá, eu sou Enzo!</h1>
+    <p class="cabecalho__subtitulo">Estudante de Análise e Desenvolvimento de Sistemas</p>
   </header>
 
-  <nav>
-    <ul>
-      <li><a href="#sobre">Sobre mim</a></li>
-      <li><a href="#formacao">Formação</a></li>
-      <li><a href="#conhecimentos">Conhecimentos</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#contato">Contato</a></li>
+  <nav class="menu" aria-label="Navegação principal">
+    <ul class="menu__lista">
+      <li><a class="menu__link" href="#sobre">Sobre mim</a></li>
+      <li><a class="menu__link" href="#formacao">Formação</a></li>
+      <li><a class="menu__link" href="#conhecimentos">Conhecimentos</a></li>
+      <li><a class="menu__link" href="#projetos">Projetos</a></li>
+      <li><a class="menu__link" href="#contato">Contato</a></li>
     </ul>
   </nav>
 
-  <main>
-    <section id="sobre">
-      <h2>Sobre Mim</h2>
-      <p>Bem-vindo ao meu site simples na internet. Sou apaixonado por tecnologia e inovação.</p>
+  <main class="conteudo">
+    <section id="sobre" class="secao">
+      <h2 class="secao__titulo">Sobre Mim</h2>
+      <p>Bem-vindo ao meu portfólio na internet. Sou apaixonado por tecnologia e inovação.</p>
       <p>Sou estudante de Análise e Desenvolvimento de Sistemas na FAESA, gosto muito de aprender e descobrir coisas novas, sou fã de música e gosto de jogar!</p>
     </section>
 
-    <section id="formacao">
-      <h2>Formação Acadêmica</h2>
-      <ul>
-        <li><strong>Instituição:</strong> FAESA</li>
-        <li><strong>Curso:</strong> Análise e Desenvolvimento de Sistemas</li>
-        <li><strong>Período:</strong> 4º Período</li>
+    <section id="formacao" class="secao">
+      <h2 class="secao__titulo">Formação Acadêmica</h2>
+      <ul class="formacao">
+        <li class="formacao__item"><strong>Instituição:</strong> <span>FAESA</span></li>
+        <li class="formacao__item"><strong>Curso:</strong> <span>Análise e Desenvolvimento de Sistemas</span></li>
+        <li class="formacao__item"><strong>Período:</strong> <span>4º Período</span></li>
       </ul>
     </section>
 
-    <section id="conhecimentos">
-      <h2>Conhecimentos</h2>
-      <ul>
-        <li>
-          <img width="60" height="60" src="img/java.webp" alt="Logotipo do Java">
+    <section id="conhecimentos" class="secao">
+      <h2 class="secao__titulo">Conhecimentos</h2>
+      <ul class="habilidades">
+        <li class="habilidade">
+          <img class="habilidade__icone" width="60" height="60" src="img/java.webp" alt="Logotipo do Java">
           Java
         </li>
-        <li>
-          <img width="60" height="60" src="img/python.webp" alt="Logotipo do Python">
+        <li class="habilidade">
+          <img class="habilidade__icone" width="60" height="60" src="img/python.webp" alt="Logotipo do Python">
           Python
         </li>
-        <li>
-          <img width="60" height="60" src="img/html.webp" alt="Logotipo do HTML">
+        <li class="habilidade">
+          <img class="habilidade__icone" width="60" height="60" src="img/html.webp" alt="Logotipo do HTML">
           HTML
         </li>
       </ul>
     </section>
 
-    <section id="projetos">
-      <h2>Projetos desenvolvidos na faculdade</h2>
-      <article>
-        <h3>Market Faesa - MarketPlace Digital</h3>
-        <p>Projeto focado em criar um marketplace digital.</p>
-      </article>
+    <section id="projetos" class="secao">
+      <h2 class="secao__titulo">Projetos desenvolvidos na faculdade</h2>
+      <div class="projetos">
+        <article class="projeto">
+          <h3 class="projeto__titulo">Market Faesa - MarketPlace Digital</h3>
+          <p>Projeto focado em criar um marketplace digital.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="secao secao--destaque">
+      <h2 class="secao__titulo">Contato</h2>
+      <ul class="contatos">
+        <li><a class="botao" href="mailto:enzopc09@gmail.com">Me envie um e-mail</a></li>
+        <li><a class="botao" href="https://github.com/EnzoCoutinh0" target="_blank" rel="noopener">Meu GitHub</a></li>
+        <li><a class="botao" href="https://www.linkedin.com/in/enzo-coutinho-101859365" target="_blank" rel="noopener">Meu LinkedIn</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer id="contato">
-    <h2>Contato</h2>
-    <ul>
-      <li><a href="mailto:enzopc09@gmail.com">Me envie um e-mail</a></li>
-      <li><a href="https://github.com/EnzoCoutinh0" target="_blank" rel="noopener">Meu GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/enzo-coutinho-101859365" target="_blank" rel="noopener">Meu LinkedIn</a></li>
-    </ul>
+  <footer class="rodape">
+    <p>&copy; 2026 Enzo Coutinho &middot; Portfólio desenvolvido com HTML e CSS</p>
   </footer>
 
 </body>
