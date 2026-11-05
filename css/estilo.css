@@ -255,3 +255,56 @@ a:focus-visible {
   margin-bottom: var(--espaco-1);
 }
 
+/* ---------- Contato ---------- */
+.secao--destaque {
+  background: linear-gradient(135deg, var(--azul-900), var(--azul-800));
+  border-color: var(--azul-900);
+  text-align: center;
+}
+
+.secao--destaque .secao__titulo {
+  justify-content: center;
+  color: var(--branco);
+}
+
+.secao--destaque .secao__titulo::before {
+  background: var(--azul-100);
+}
+
+.contatos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.botao {
+  display: inline-block;
+  min-width: 170px;
+  padding: 12px 20px;
+  border: 1px solid var(--cinza-300);
+  border-radius: 999px;
+  color: var(--branco);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--transicao), color var(--transicao);
+}
+
+.botao:hover,
+.botao:focus-visible {
+  background-color: var(--branco);
+  color: var(--azul-800);
+}
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  background-color: var(--azul-900);
+  text-align: center;
+  padding: var(--espaco-3);
+}
+
+.rodape p {
+  color: var(--cinza-300);
+  font-size: 0.9rem;
+}
+
