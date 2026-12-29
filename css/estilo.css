@@ -1,9 +1,4 @@
-/* =========================================================
-   Portfólio — Enzo Coutinho
-   Folha de estilo principal
-   ========================================================= */
-
-/* ---------- Variáveis (paleta, espaçamentos, efeitos) ---------- */
+/* Variáveis (paleta, espaçamentos, efeitos) */
 :root {
   --azul-900: #0f172a;
   --azul-800: #1e3a8a;
@@ -29,7 +24,7 @@
   --transicao: 0.25s ease;
 }
 
-/* ---------- Reset e base ---------- */
+/* Reset e base */
 *,
 *::before,
 *::after {
@@ -68,7 +63,7 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* ---------- Cabeçalho ---------- */
+/* Cabeçalho */
 .cabecalho {
   background: linear-gradient(135deg, var(--azul-800), var(--azul-600));
   color: var(--branco);
@@ -90,7 +85,7 @@ a:focus-visible {
   color: var(--azul-100);
 }
 
-/* ---------- Menu fixo (Flexbox + sticky) ---------- */
+/* Menu fixo (Flexbox + sticky) */
 .menu {
   position: sticky;
   top: 0;
@@ -126,7 +121,7 @@ a:focus-visible {
   color: var(--branco);
 }
 
-/* ---------- Conteúdo e seções ---------- */
+/* Conteúdo e seções */
 .conteudo {
   max-width: 1000px;
   margin: var(--espaco-4) auto var(--espaco-5);
@@ -170,7 +165,7 @@ a:focus-visible {
   margin-top: 12px;
 }
 
-/* ---------- Formação ---------- */
+/* Formação */
 .formacao {
   display: flex;
   flex-direction: column;
@@ -193,7 +188,7 @@ a:focus-visible {
   border-left-color: var(--azul-800);
 }
 
-/* ---------- Conhecimentos (Flexbox) ---------- */
+/* Conhecimentos (Flexbox) */
 .habilidades {
   display: flex;
   flex-wrap: wrap;
@@ -228,7 +223,7 @@ a:focus-visible {
   padding: 4px;
 }
 
-/* ---------- Projetos (Flexbox) ---------- */
+/* Projetos (Flexbox) */
 .projetos {
   display: flex;
   flex-wrap: wrap;
@@ -255,7 +250,7 @@ a:focus-visible {
   margin-bottom: var(--espaco-1);
 }
 
-/* ---------- Contato ---------- */
+/* Contato */
 .secao--destaque {
   background: linear-gradient(135deg, var(--azul-900), var(--azul-800));
   border-color: var(--azul-900);
@@ -296,7 +291,7 @@ a:focus-visible {
   color: var(--azul-800);
 }
 
-/* ---------- Rodapé ---------- */
+/* Rodapé */
 .rodape {
   background-color: var(--azul-900);
   text-align: center;
@@ -308,7 +303,7 @@ a:focus-visible {
   font-size: 0.9rem;
 }
 
-/* ---------- Responsividade ---------- */
+/* Responsividade */
 @media (max-width: 720px) {
   .cabecalho {
     padding: 48px var(--espaco-2);
